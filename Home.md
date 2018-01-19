@@ -17,5 +17,5 @@
 
 * Update version string in Updater #define MyAppVersion "3.1.1" as well as version.txt but note the Updater version of the Updater packed in _SetupMyReels_ will the same as the _SetupMyReels_ version. The separate Updater for D/L should contain the incremented counter.
 * If updating an older version (see [Homepage](http://members.ozemail.com.au/~lmstearn/index.html#MyReels)), remember to pack Quotes.exe and OldQuotes.exe with old versions of 7-zip e.g. 7z916.exe, as later versions will not extract on Win9x, for example. Alternatively use 7z916 on Win9*, but use "copy to" rather than drag & drop extraction to avoid the "file system" errors.
-
+* Can pack from installed directory, but when trialing uninstall script, do _not_ delete extra folders when prompted post uninstall dialogs.
 
