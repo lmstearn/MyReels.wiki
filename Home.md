@@ -13,7 +13,7 @@
  - - - -
 * Version 1.X Hallfame.s$t files not compatible with versions 2X. Quotes.s$t files created by versions older than 2.2X should be replaced or deleted. Please consult Monte Carlo in help before using the Monte Carlo feature. Vb6 Runtime files included. <Shift> or Right-Click on Game Screen for menu. Problems or queries with Installing, Uninstalling, Version or Version History details, refer to the bundled help (MyReels.chm) file.
 
-### Notes For Packing:
+### Author Note For Packing:
 
 * Update version string in Updater #define MyAppVersion "3.1.1" as well as version.txt but note the Updater version of the Updater packed in _SetupMyReels_ will the same as the _SetupMyReels_ version. The separate Updater for D/L should contain the incremented counter.
 * If updating an older version (see [Homepage](http://members.ozemail.com.au/~lmstearn/index.html#MyReels)), remember to pack Quotes.exe and OldQuotes.exe with old versions of 7-zip e.g. 7z916.exe, as later versions will not extract on Win9x, for example. Alternatively use 7z916 on Win9*, but use "copy to" rather than drag & drop extraction to avoid the "file system" errors.
