@@ -1,6 +1,6 @@
  # Welcome to the MyReels wiki! #
 
- ## [MyReels V 3.1.](../) ##
+ ## [MyReels V 3.2.](../) ##
 #### Windows: Freeware Slot Machine styled game with multiple paylines. ####
  - - - -
 * VB6 program that makes for some kind of three payline game featuring an extensive range of quotes with pictures and sounds. The machine is a five-reel slot that uses photographs saved as .bmp files for game symbols. From the configuration menu, you can change the graphics of the symbols, and select different sound effects, background MIDI files, and substitution symbols that offer additional payoffs, starting bank amount, and lots more variations.
@@ -15,7 +15,7 @@
 
 ### Author Note For Packing:
 
-* Update version string in Updater e.g. #define MyAppVersion "3.1.1" as well as version.txt but note the Updater version of the Updater packed in _SetupMyReels_ will the same as the _SetupMyReels_ version. The separate Updater for D/L should contain the incremented counter.
+* Update version string in Updater e.g. #define MyAppVersion "3.2.1" as well as version.txt but note the Updater version of the Updater packed in _SetupMyReels_ will be the same as the _SetupMyReels_ version. The separate Updater for D/L should contain the incremented counter.
 * If updating an older version (see [Homepage](http://members.ozemail.com.au/~lmstearn/index.html#MyReels)), remember to pack Quotes.exe and OldQuotes.exe with old versions of 7-zip e.g. 7z916.exe, as later versions will not extract on Win9x, for example. Alternatively use 7z916 on Win9*, but use "copy to" rather than drag & drop extraction to avoid the "file system" errors.
 * Can pack from installed directory, but when trialling uninstall script, do _not_ delete extra folders when prompted in the post-uninstall dialogs.
 
