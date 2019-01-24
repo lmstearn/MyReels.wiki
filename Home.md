@@ -1,12 +1,12 @@
  # Welcome to the MyReels wiki! #
 
- ## [MyReels V 3.2.1](../) ##
+ ## [MyReels V 3.3](../) ##
 #### Windows: Freeware Slot Machine styled game with multiple paylines. ####
  - - - -
 * VB6 program that makes for some kind of three payline game featuring an extensive range of quotes with pictures and sounds. The machine is a five-reel slot that uses photographs saved as .bmp files for game symbols. From the configuration menu, you can change the graphics of the symbols, and select different sound effects, background MIDI files, and substitution symbols that offer additional payoffs, starting bank amount, and lots more variations.
  - - - -
- ### [3.2 Installer Download](http://www.theassimilationlab.com/forums/files/file/1372-myreels/) (Windows only) ###
-Then launch the 3.2.X update from the Start Menu.
+ ### [3.3 Installer Download](http://www.theassimilationlab.com/forums/files/file/1372-myreels/) (Windows only) ###
+Then launch the 3.3.X update from the Start Menu.
  - - - -
 * Uninstalling version 1.X OR 2.0X OR 2.1X prior to installing later version is recommended, and in any case automated with the new installation routine.  Profile Configurations other than the default or generic will not be changed in the uninstall, and, to preserve functionality of existing shortcuts, the MyReels base directory used in older versions is recommended for the installation of versions 2.2X or later.
  - - - -
@@ -16,7 +16,7 @@ Then launch the 3.2.X update from the Start Menu.
 
 ### Author Note For Packing:
 
-* Update version string in Updater e.g. #define MyAppVersion "3.2.1" as well as version.txt but note the Updater version of the Updater packed in _SetupMyReels_ will be the same as the _SetupMyReels_ version. The separate Updater for D/L should contain the incremented counter.
+* Update version string in Updater e.g. #define MyAppVersion "3.3.1" as well as version.txt but note the Updater version of the Updater packed in _SetupMyReels_ will be the same as the _SetupMyReels_ version. The separate Updater for D/L should contain the incremented counter.
 * If updating an older version (see [Homepage](http://members.ozemail.com.au/~lmstearn/index.html#MyReels)), remember to pack Quotes.exe and OldQuotes.exe with old versions of 7-zip e.g. 7z916.exe, as later versions will not extract on Win9x, for example. Alternatively use 7z916 on Win9*, but use "copy to" rather than drag & drop extraction to avoid the "file system" errors.
 * Can pack from installed directory, but when trialling uninstall script, do _not_ delete extra folders when prompted in the post-uninstall dialogs.
 
