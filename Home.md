@@ -16,7 +16,7 @@ Then launch the 3.3.X update from the Start Menu.
 
 ### Author Note For Packing:
 
-* Update version string in Updater e.g. #define MyAppVersion "3.3.1" as well as version.txt but note the Updater version of the Updater packed in _SetupMyReels_ will be the same as the _SetupMyReels_ version. The separate Updater for D/L should contain the incremented counter. To allow for incremental updates of the same version, the value in version.txt _must_ be greater than the updater version.
+* Update version string in Updater e.g. #define MyAppVersion "3.3.1" as well as version.txt but note the Updater version of the Updater packed in _SetupMyReels_ will be the same as the _SetupMyReels_ version. The separate Updater for D/L should contain the incremented counter. To allow for incremental updates of the same version, the value in version.txt _must_ be greater than the most recent Updater version.
 * If updating an older version (see [Homepage](http://members.ozemail.com.au/~lmstearn/index.html#MyReels)), remember to pack Quotes.exe and OldQuotes.exe with old versions of 7-zip e.g. 7z916.exe, as later versions will not extract on Win9x, for example. Alternatively use 7z916 on Win9*, but use "copy to" rather than drag & drop extraction to avoid the "file system" errors.
 * Can pack from installed directory, but when trialling uninstall script, do _not_ delete extra folders when prompted in the post-uninstall dialogs.
 
