@@ -8,7 +8,7 @@
  ### [3.3 Installer Download](http://www.theassimilationlab.com/forums/files/file/1372-myreels/) (Windows only) ###
 Then launch the 3.3.X update from the Start Menu.
  - - - -
-* Uninstalling version 1.X OR 2.0X OR 2.1X prior to installing later version is recommended, and in any case automated with the new installation routine.  Profile Configurations other than the default or generic will not be changed in the uninstall, and, to preserve functionality of existing shortcuts, the MyReels base directory used in older versions is recommended for the installation of versions 2.2X or later.
+* For systems XP and older, consult the [Homepage](http://members.ozemail.com.au/~lmstearn/index.html#MyReels) for details. Uninstalling version 1.X OR 2.0X OR 2.1X prior to installing a later version is recommended, and in any case automated with the newer Inno Setup installation routine. Profile Configurations other than the default or generic will not be changed in the uninstall, and, to preserve functionality of existing shortcuts, the MyReels base directory used in older versions is recommended for the installation of versions 2.2X or later.
  - - - -
 * First time users note that the base install directory pathname should be (still, sorry) 100 characters or less. If access to MyReels Profiles is required via the Start button, it is recommended that the MyReels Group (already chosen from the Start Menu / Programs Group as default during installation), remains selected so that new Profile Configuration shortcuts can be written there.
  - - - -
